@@ -1,0 +1,51 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12"]
+    services:
+      redis:
+        image: redis:7-alpine
+        ports: ["6379:6379"]
+        options: >-
+          --health-cmd "redis-cli ping" --health-interval 5s --health-timeout 3s --health-retries 10
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_USER: driftguard
+          POSTGRES_PASSWORD: driftguard
+          POSTGRES_DB: driftguard
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U driftguard" --health-interval 5s --health-timeout 3s
+          --health-retries 10
+    env:
+      REDIS_URL: redis://localhost:6379/0
+      DRIFTGUARD_TEST_POSTGRES_URL: postgresql://driftguard:driftguard@localhost:5432/driftguard
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+      - run: pip install -e ".[dev,postgres]"
+      - run: ruff check .
+      - run: ruff format --check .
+      - run: pytest -q
+      - name: Benchmark smoke test
+        run: python -m benchmarks.bench_detection --quick --out /tmp/bench
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t driftguard .
+      - run: docker compose config -q
