@@ -1,0 +1,36 @@
+{
+ "meta": {
+  "cpu_count": 1,
+  "platform": "Linux-6.18.44-fc-v2771-x86_64-with-glibc2.39",
+  "python": "3.12.3",
+  "numpy": "2.5.4",
+  "redis": "7.0.15",
+  "events": 100000
+ },
+ "monitor_tabular_only": {
+  "events": 100000,
+  "seconds": 2.411065107000013,
+  "events_per_sec": 41475.445731295826
+ },
+ "monitor_with_16d_embedding_mmd": {
+  "events": 100000,
+  "seconds": 3.9755088859999432,
+  "events_per_sec": 25154.012446597113
+ },
+ "redis_streams_worker_sqlite": {
+  "events": 100000,
+  "xadd_entries_per_sec": 2892.9824252715234,
+  "worker_seconds": 4.581595781999795,
+  "worker_events_per_sec": 21826.45627379017,
+  "alerts_on_stationary_stream": 0
+ },
+ "http_ingest": {
+  "requests": 400,
+  "accepted_requests": 400,
+  "batch": 250,
+  "concurrency": 8,
+  "seconds": 5.318382809000013,
+  "events_per_sec": 18802.70818993612,
+  "requests_per_sec": 75.21083275974446
+ }
+}

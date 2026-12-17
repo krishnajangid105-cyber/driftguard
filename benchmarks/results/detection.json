@@ -1,0 +1,1433 @@
+{
+ "meta": {
+  "replicates": 20,
+  "null_events_per_run": 16000,
+  "post_events": 3000,
+  "reference_size": 2000,
+  "drift_at_event": 4000,
+  "window": 1000,
+  "sample_size": 400,
+  "check_every": 250,
+  "python": "3.12.3",
+  "numpy": "2.5.4",
+  "cpu_count": 1,
+  "runtime_seconds": 60.33758306503296
+ },
+ "default_policy": {
+  "feature_drift (KS & PSI gate)": {
+   "covariate sigma=0.5": {
+    "detected": 20,
+    "runs": 20,
+    "median_delay": 1000.0,
+    "p90_delay": 1250.0
+   },
+   "covariate sigma=1.0": {
+    "detected": 20,
+    "runs": 20,
+    "median_delay": 500.0,
+    "p90_delay": 525.0000000000003
+   },
+   "covariate sigma=2.0": {
+    "detected": 20,
+    "runs": 20,
+    "median_delay": 250.0,
+    "p90_delay": 500.0
+   },
+   "local covariate sigma=2.5 (x2>0.5)": {
+    "detected": 20,
+    "runs": 20,
+    "median_delay": 750.0,
+    "p90_delay": 750.0
+   },
+   "prior pi=0.6": {
+    "detected": 0,
+    "runs": 20,
+    "median_delay": null,
+    "p90_delay": null
+   },
+   "prior pi=0.8": {
+    "detected": 20,
+    "runs": 20,
+    "median_delay": 1000.0,
+    "p90_delay": 2025.0000000000005
+   },
+   "concept m=0.5": {
+    "detected": 0,
+    "runs": 20,
+    "median_delay": null,
+    "p90_delay": null
+   },
+   "concept m=1.0": {
+    "detected": 0,
+    "runs": 20,
+    "median_delay": null,
+    "p90_delay": null
+   },
+   "concept m=1.0, 10% labels": {
+    "detected": 0,
+    "runs": 20,
+    "median_delay": null,
+    "p90_delay": null
+   }
+  },
+  "mmd": {
+   "covariate sigma=0.5": {
+    "detected": 16,
+    "runs": 20,
+    "median_delay": 1375.0,
+    "p90_delay": 1875.0
+   },
+   "covariate sigma=1.0": {
+    "detected": 20,
+    "runs": 20,
+    "median_delay": 750.0,
+    "p90_delay": 1025.0000000000005
+   },
+   "covariate sigma=2.0": {
+    "detected": 20,
+    "runs": 20,
+    "median_delay": 625.0,
+    "p90_delay": 750.0
+   },
+   "local covariate sigma=2.5 (x2>0.5)": {
+    "detected": 19,
+    "runs": 20,
+    "median_delay": 1000.0,
+    "p90_delay": 1049.9999999999998
+   },
+   "prior pi=0.6": {
+    "detected": 1,
+    "runs": 20,
+    "median_delay": 1500.0,
+    "p90_delay": 1500.0
+   },
+   "prior pi=0.8": {
+    "detected": 17,
+    "runs": 20,
+    "median_delay": 1250.0,
+    "p90_delay": 2450.0
+   },
+   "concept m=0.5": {
+    "detected": 0,
+    "runs": 20,
+    "median_delay": null,
+    "p90_delay": null
+   },
+   "concept m=1.0": {
+    "detected": 0,
+    "runs": 20,
+    "median_delay": null,
+    "p90_delay": null
+   },
+   "concept m=1.0, 10% labels": {
+    "detected": 0,
+    "runs": 20,
+    "median_delay": null,
+    "p90_delay": null
+   }
+  },
+  "adwin_error": {
+   "covariate sigma=0.5": {
+    "detected": 0,
+    "runs": 20,
+    "median_delay": null,
+    "p90_delay": null
+   },
+   "covariate sigma=1.0": {
+    "detected": 0,
+    "runs": 20,
+    "median_delay": null,
+    "p90_delay": null
+   },
+   "covariate sigma=2.0": {
+    "detected": 7,
+    "runs": 20,
+    "median_delay": 1952.0,
+    "p90_delay": 2393.6
+   },
+   "local covariate sigma=2.5 (x2>0.5)": {
+    "detected": 3,
+    "runs": 20,
+    "median_delay": 2368.0,
+    "p90_delay": 2828.8
+   },
+   "prior pi=0.6": {
+    "detected": 0,
+    "runs": 20,
+    "median_delay": null,
+    "p90_delay": null
+   },
+   "prior pi=0.8": {
+    "detected": 0,
+    "runs": 20,
+    "median_delay": null,
+    "p90_delay": null
+   },
+   "concept m=0.5": {
+    "detected": 20,
+    "runs": 20,
+    "median_delay": 224.0,
+    "p90_delay": 323.20000000000005
+   },
+   "concept m=1.0": {
+    "detected": 20,
+    "runs": 20,
+    "median_delay": 64.0,
+    "p90_delay": 99.20000000000005
+   },
+   "concept m=1.0, 10% labels": {
+    "detected": 20,
+    "runs": 20,
+    "median_delay": 981.5,
+    "p90_delay": 1206.8000000000002
+   }
+  },
+  "ph_error": {
+   "covariate sigma=0.5": {
+    "detected": 0,
+    "runs": 20,
+    "median_delay": null,
+    "p90_delay": null
+   },
+   "covariate sigma=1.0": {
+    "detected": 0,
+    "runs": 20,
+    "median_delay": null,
+    "p90_delay": null
+   },
+   "covariate sigma=2.0": {
+    "detected": 0,
+    "runs": 20,
+    "median_delay": null,
+    "p90_delay": null
+   },
+   "local covariate sigma=2.5 (x2>0.5)": {
+    "detected": 0,
+    "runs": 20,
+    "median_delay": null,
+    "p90_delay": null
+   },
+   "prior pi=0.6": {
+    "detected": 0,
+    "runs": 20,
+    "median_delay": null,
+    "p90_delay": null
+   },
+   "prior pi=0.8": {
+    "detected": 0,
+    "runs": 20,
+    "median_delay": null,
+    "p90_delay": null
+   },
+   "concept m=0.5": {
+    "detected": 20,
+    "runs": 20,
+    "median_delay": 279.0,
+    "p90_delay": 374.00000000000006
+   },
+   "concept m=1.0": {
+    "detected": 20,
+    "runs": 20,
+    "median_delay": 117.0,
+    "p90_delay": 139.60000000000002
+   },
+   "concept m=1.0, 10% labels": {
+    "detected": 20,
+    "runs": 20,
+    "median_delay": 1495.5,
+    "p90_delay": 1920.7000000000003
+   }
+  },
+  "adwin_confidence": {
+   "covariate sigma=0.5": {
+    "detected": 0,
+    "runs": 20,
+    "median_delay": null,
+    "p90_delay": null
+   },
+   "covariate sigma=1.0": {
+    "detected": 2,
+    "runs": 20,
+    "median_delay": 656.0,
+    "p90_delay": 745.6
+   },
+   "covariate sigma=2.0": {
+    "detected": 9,
+    "runs": 20,
+    "median_delay": 448.0,
+    "p90_delay": 1478.4
+   },
+   "local covariate sigma=2.5 (x2>0.5)": {
+    "detected": 7,
+    "runs": 20,
+    "median_delay": 928.0,
+    "p90_delay": 1580.8000000000002
+   },
+   "prior pi=0.6": {
+    "detected": 0,
+    "runs": 20,
+    "median_delay": null,
+    "p90_delay": null
+   },
+   "prior pi=0.8": {
+    "detected": 0,
+    "runs": 20,
+    "median_delay": null,
+    "p90_delay": null
+   },
+   "concept m=0.5": {
+    "detected": 0,
+    "runs": 20,
+    "median_delay": null,
+    "p90_delay": null
+   },
+   "concept m=1.0": {
+    "detected": 0,
+    "runs": 20,
+    "median_delay": null,
+    "p90_delay": null
+   },
+   "concept m=1.0, 10% labels": {
+    "detected": 0,
+    "runs": 20,
+    "median_delay": null,
+    "p90_delay": null
+   }
+  },
+  "ph_confidence": {
+   "covariate sigma=0.5": {
+    "detected": 0,
+    "runs": 20,
+    "median_delay": null,
+    "p90_delay": null
+   },
+   "covariate sigma=1.0": {
+    "detected": 0,
+    "runs": 20,
+    "median_delay": null,
+    "p90_delay": null
+   },
+   "covariate sigma=2.0": {
+    "detected": 0,
+    "runs": 20,
+    "median_delay": null,
+    "p90_delay": null
+   },
+   "local covariate sigma=2.5 (x2>0.5)": {
+    "detected": 1,
+    "runs": 20,
+    "median_delay": 574.0,
+    "p90_delay": 574.0
+   },
+   "prior pi=0.6": {
+    "detected": 0,
+    "runs": 20,
+    "median_delay": null,
+    "p90_delay": null
+   },
+   "prior pi=0.8": {
+    "detected": 0,
+    "runs": 20,
+    "median_delay": null,
+    "p90_delay": null
+   },
+   "concept m=0.5": {
+    "detected": 0,
+    "runs": 20,
+    "median_delay": null,
+    "p90_delay": null
+   },
+   "concept m=1.0": {
+    "detected": 0,
+    "runs": 20,
+    "median_delay": null,
+    "p90_delay": null
+   },
+   "concept m=1.0, 10% labels": {
+    "detected": 0,
+    "runs": 20,
+    "median_delay": null,
+    "p90_delay": null
+   }
+  },
+  "any": {
+   "covariate sigma=0.5": {
+    "detected": 20,
+    "runs": 20,
+    "median_delay": 1000.0,
+    "p90_delay": 1250.0
+   },
+   "covariate sigma=1.0": {
+    "detected": 20,
+    "runs": 20,
+    "median_delay": 500.0,
+    "p90_delay": 525.0000000000003
+   },
+   "covariate sigma=2.0": {
+    "detected": 20,
+    "runs": 20,
+    "median_delay": 250.0,
+    "p90_delay": 500.0
+   },
+   "local covariate sigma=2.5 (x2>0.5)": {
+    "detected": 20,
+    "runs": 20,
+    "median_delay": 750.0,
+    "p90_delay": 750.0
+   },
+   "prior pi=0.6": {
+    "detected": 1,
+    "runs": 20,
+    "median_delay": 1500.0,
+    "p90_delay": 1500.0
+   },
+   "prior pi=0.8": {
+    "detected": 20,
+    "runs": 20,
+    "median_delay": 1000.0,
+    "p90_delay": 1325.0000000000011
+   },
+   "concept m=0.5": {
+    "detected": 20,
+    "runs": 20,
+    "median_delay": 224.0,
+    "p90_delay": 323.20000000000005
+   },
+   "concept m=1.0": {
+    "detected": 20,
+    "runs": 20,
+    "median_delay": 64.0,
+    "p90_delay": 99.20000000000005
+   },
+   "concept m=1.0, 10% labels": {
+    "detected": 20,
+    "runs": 20,
+    "median_delay": 981.5,
+    "p90_delay": 1206.8000000000002
+   }
+  }
+ },
+ "null_default": {
+  "feature_drift (KS & PSI gate)": {
+   "alarms_per_10k": 0.0,
+   "runs_with_alarm": 0,
+   "runs": 20
+  },
+  "mmd": {
+   "alarms_per_10k": 0.0,
+   "runs_with_alarm": 0,
+   "runs": 20
+  },
+  "adwin_error": {
+   "alarms_per_10k": 0.0,
+   "runs_with_alarm": 0,
+   "runs": 20
+  },
+  "ph_error": {
+   "alarms_per_10k": 0.0,
+   "runs_with_alarm": 0,
+   "runs": 20
+  },
+  "adwin_confidence": {
+   "alarms_per_10k": 0.0,
+   "runs_with_alarm": 0,
+   "runs": 20
+  },
+  "ph_confidence": {
+   "alarms_per_10k": 0.0,
+   "runs_with_alarm": 0,
+   "runs": 20
+  },
+  "any": {
+   "alarms_per_10k": 0.0,
+   "runs_with_alarm": 0,
+   "runs": 20
+  }
+ },
+ "sweeps": {
+  "ks|0.05": {
+   "family": "ks",
+   "param": 0.05,
+   "alarms_per_10k": 1.3571428571428572,
+   "runs_with_alarm": 17,
+   "runs": 20,
+   "scenarios": {
+    "covariate sigma=1.0": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 250.0,
+     "p90_delay": 500.0
+    },
+    "prior pi=0.8": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 500.0,
+     "p90_delay": 525.0000000000003
+    },
+    "local covariate sigma=2.5 (x2>0.5)": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 500.0,
+     "p90_delay": 500.0
+    }
+   }
+  },
+  "ks|0.01": {
+   "family": "ks",
+   "param": 0.01,
+   "alarms_per_10k": 0.17857142857142858,
+   "runs_with_alarm": 5,
+   "runs": 20,
+   "scenarios": {
+    "covariate sigma=1.0": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 250.0,
+     "p90_delay": 500.0
+    },
+    "prior pi=0.8": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 500.0,
+     "p90_delay": 750.0
+    },
+    "local covariate sigma=2.5 (x2>0.5)": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 500.0,
+     "p90_delay": 500.0
+    }
+   }
+  },
+  "ks|0.001": {
+   "family": "ks",
+   "param": 0.001,
+   "alarms_per_10k": 0.0,
+   "runs_with_alarm": 0,
+   "runs": 20,
+   "scenarios": {
+    "covariate sigma=1.0": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 500.0,
+     "p90_delay": 500.0
+    },
+    "prior pi=0.8": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 750.0,
+     "p90_delay": 775.0000000000003
+    },
+    "local covariate sigma=2.5 (x2>0.5)": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 500.0,
+     "p90_delay": 750.0
+    }
+   }
+  },
+  "ks|0.0001": {
+   "family": "ks",
+   "param": 0.0001,
+   "alarms_per_10k": 0.0,
+   "runs_with_alarm": 0,
+   "runs": 20,
+   "scenarios": {
+    "covariate sigma=1.0": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 500.0,
+     "p90_delay": 500.0
+    },
+    "prior pi=0.8": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 750.0,
+     "p90_delay": 1000.0
+    },
+    "local covariate sigma=2.5 (x2>0.5)": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 625.0,
+     "p90_delay": 750.0
+    }
+   }
+  },
+  "ks|1e-06": {
+   "family": "ks",
+   "param": 1e-06,
+   "alarms_per_10k": 0.0,
+   "runs_with_alarm": 0,
+   "runs": 20,
+   "scenarios": {
+    "covariate sigma=1.0": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 500.0,
+     "p90_delay": 500.0
+    },
+    "prior pi=0.8": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 750.0,
+     "p90_delay": 1000.0
+    },
+    "local covariate sigma=2.5 (x2>0.5)": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 750.0,
+     "p90_delay": 750.0
+    }
+   }
+  },
+  "ks|1e-09": {
+   "family": "ks",
+   "param": 1e-09,
+   "alarms_per_10k": 0.0,
+   "runs_with_alarm": 0,
+   "runs": 20,
+   "scenarios": {
+    "covariate sigma=1.0": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 500.0,
+     "p90_delay": 750.0
+    },
+    "prior pi=0.8": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 1000.0,
+     "p90_delay": 1250.0
+    },
+    "local covariate sigma=2.5 (x2>0.5)": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 750.0,
+     "p90_delay": 1000.0
+    }
+   }
+  },
+  "psi|0.05": {
+   "family": "psi",
+   "param": 0.05,
+   "alarms_per_10k": 6.214285714285714,
+   "runs_with_alarm": 20,
+   "runs": 20,
+   "scenarios": {
+    "covariate sigma=1.0": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 250.0,
+     "p90_delay": 250.0
+    },
+    "prior pi=0.8": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 375.0,
+     "p90_delay": 525.0000000000003
+    },
+    "local covariate sigma=2.5 (x2>0.5)": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 250.0,
+     "p90_delay": 500.0
+    }
+   }
+  },
+  "psi|0.1": {
+   "family": "psi",
+   "param": 0.1,
+   "alarms_per_10k": 0.0,
+   "runs_with_alarm": 0,
+   "runs": 20,
+   "scenarios": {
+    "covariate sigma=1.0": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 500.0,
+     "p90_delay": 500.0
+    },
+    "prior pi=0.8": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 750.0,
+     "p90_delay": 1000.0
+    },
+    "local covariate sigma=2.5 (x2>0.5)": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 500.0,
+     "p90_delay": 750.0
+    }
+   }
+  },
+  "psi|0.2": {
+   "family": "psi",
+   "param": 0.2,
+   "alarms_per_10k": 0.0,
+   "runs_with_alarm": 0,
+   "runs": 20,
+   "scenarios": {
+    "covariate sigma=1.0": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 500.0,
+     "p90_delay": 525.0000000000003
+    },
+    "prior pi=0.8": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 1000.0,
+     "p90_delay": 2025.0000000000005
+    },
+    "local covariate sigma=2.5 (x2>0.5)": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 750.0,
+     "p90_delay": 750.0
+    }
+   }
+  },
+  "psi|0.25": {
+   "family": "psi",
+   "param": 0.25,
+   "alarms_per_10k": 0.0,
+   "runs_with_alarm": 0,
+   "runs": 20,
+   "scenarios": {
+    "covariate sigma=1.0": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 750.0,
+     "p90_delay": 750.0
+    },
+    "prior pi=0.8": {
+     "detected": 15,
+     "runs": 20,
+     "median_delay": 1000.0,
+     "p90_delay": 2150.0
+    },
+    "local covariate sigma=2.5 (x2>0.5)": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 750.0,
+     "p90_delay": 1000.0
+    }
+   }
+  },
+  "psi|0.4": {
+   "family": "psi",
+   "param": 0.4,
+   "alarms_per_10k": 0.0,
+   "runs_with_alarm": 0,
+   "runs": 20,
+   "scenarios": {
+    "covariate sigma=1.0": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 750.0,
+     "p90_delay": 750.0
+    },
+    "prior pi=0.8": {
+     "detected": 2,
+     "runs": 20,
+     "median_delay": 2125.0,
+     "p90_delay": 2625.0
+    },
+    "local covariate sigma=2.5 (x2>0.5)": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 1250.0,
+     "p90_delay": 2275.0000000000005
+    }
+   }
+  },
+  "js|0.005": {
+   "family": "js",
+   "param": 0.005,
+   "alarms_per_10k": 1.7142857142857142,
+   "runs_with_alarm": 20,
+   "runs": 20,
+   "scenarios": {
+    "covariate sigma=1.0": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 250.0,
+     "p90_delay": 250.0
+    },
+    "prior pi=0.8": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 250.0,
+     "p90_delay": 250.0
+    },
+    "local covariate sigma=2.5 (x2>0.5)": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 250.0,
+     "p90_delay": 250.0
+    }
+   }
+  },
+  "js|0.01": {
+   "family": "js",
+   "param": 0.01,
+   "alarms_per_10k": 4.535714285714286,
+   "runs_with_alarm": 20,
+   "runs": 20,
+   "scenarios": {
+    "covariate sigma=1.0": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 250.0,
+     "p90_delay": 275.00000000000034
+    },
+    "prior pi=0.8": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 500.0,
+     "p90_delay": 525.0000000000003
+    },
+    "local covariate sigma=2.5 (x2>0.5)": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 500.0,
+     "p90_delay": 500.0
+    }
+   }
+  },
+  "js|0.02": {
+   "family": "js",
+   "param": 0.02,
+   "alarms_per_10k": 0.0,
+   "runs_with_alarm": 0,
+   "runs": 20,
+   "scenarios": {
+    "covariate sigma=1.0": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 500.0,
+     "p90_delay": 500.0
+    },
+    "prior pi=0.8": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 750.0,
+     "p90_delay": 1000.0
+    },
+    "local covariate sigma=2.5 (x2>0.5)": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 500.0,
+     "p90_delay": 750.0
+    }
+   }
+  },
+  "js|0.05": {
+   "family": "js",
+   "param": 0.05,
+   "alarms_per_10k": 0.0,
+   "runs_with_alarm": 0,
+   "runs": 20,
+   "scenarios": {
+    "covariate sigma=1.0": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 750.0,
+     "p90_delay": 750.0
+    },
+    "prior pi=0.8": {
+     "detected": 11,
+     "runs": 20,
+     "median_delay": 1500.0,
+     "p90_delay": 2500.0
+    },
+    "local covariate sigma=2.5 (x2>0.5)": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 1000.0,
+     "p90_delay": 1000.0
+    }
+   }
+  },
+  "js|0.1": {
+   "family": "js",
+   "param": 0.1,
+   "alarms_per_10k": 0.0,
+   "runs_with_alarm": 0,
+   "runs": 20,
+   "scenarios": {
+    "covariate sigma=1.0": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 1000.0,
+     "p90_delay": 1000.0
+    },
+    "prior pi=0.8": {
+     "detected": 0,
+     "runs": 20,
+     "median_delay": null,
+     "p90_delay": null
+    },
+    "local covariate sigma=2.5 (x2>0.5)": {
+     "detected": 1,
+     "runs": 20,
+     "median_delay": 1750.0,
+     "p90_delay": 1750.0
+    }
+   }
+  },
+  "mmd|(0.05, 1)": {
+   "family": "mmd",
+   "param": [
+    0.05,
+    1
+   ],
+   "alarms_per_10k": 1.4642857142857142,
+   "runs_with_alarm": 17,
+   "runs": 20,
+   "scenarios": {
+    "covariate sigma=1.0": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 500.0,
+     "p90_delay": 750.0
+    },
+    "prior pi=0.8": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 750.0,
+     "p90_delay": 1500.0
+    },
+    "local covariate sigma=2.5 (x2>0.5)": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 500.0,
+     "p90_delay": 750.0
+    }
+   }
+  },
+  "mmd|(0.01, 1)": {
+   "family": "mmd",
+   "param": [
+    0.01,
+    1
+   ],
+   "alarms_per_10k": 0.17857142857142858,
+   "runs_with_alarm": 5,
+   "runs": 20,
+   "scenarios": {
+    "covariate sigma=1.0": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 500.0,
+     "p90_delay": 775.0000000000003
+    },
+    "prior pi=0.8": {
+     "detected": 19,
+     "runs": 20,
+     "median_delay": 1000.0,
+     "p90_delay": 1799.9999999999998
+    },
+    "local covariate sigma=2.5 (x2>0.5)": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 750.0,
+     "p90_delay": 1000.0
+    }
+   }
+  },
+  "mmd|(0.01, 2)": {
+   "family": "mmd",
+   "param": [
+    0.01,
+    2
+   ],
+   "alarms_per_10k": 0.0,
+   "runs_with_alarm": 0,
+   "runs": 20,
+   "scenarios": {
+    "covariate sigma=1.0": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 750.0,
+     "p90_delay": 1025.0000000000005
+    },
+    "prior pi=0.8": {
+     "detected": 17,
+     "runs": 20,
+     "median_delay": 1250.0,
+     "p90_delay": 2450.0
+    },
+    "local covariate sigma=2.5 (x2>0.5)": {
+     "detected": 19,
+     "runs": 20,
+     "median_delay": 1000.0,
+     "p90_delay": 1049.9999999999998
+    }
+   }
+  },
+  "mmd|(0.01, 3)": {
+   "family": "mmd",
+   "param": [
+    0.01,
+    3
+   ],
+   "alarms_per_10k": 0.0,
+   "runs_with_alarm": 0,
+   "runs": 20,
+   "scenarios": {
+    "covariate sigma=1.0": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 1000.0,
+     "p90_delay": 1275.0000000000005
+    },
+    "prior pi=0.8": {
+     "detected": 16,
+     "runs": 20,
+     "median_delay": 1875.0,
+     "p90_delay": 2875.0
+    },
+    "local covariate sigma=2.5 (x2>0.5)": {
+     "detected": 19,
+     "runs": 20,
+     "median_delay": 1250.0,
+     "p90_delay": 1299.9999999999998
+    }
+   }
+  },
+  "adwin_error|0.1": {
+   "family": "adwin_error",
+   "param": 0.1,
+   "alarms_per_10k": 0.1875,
+   "runs_with_alarm": 4,
+   "runs": 20,
+   "scenarios": {
+    "concept m=0.5": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 96.0,
+     "p90_delay": 163.20000000000005
+    },
+    "concept m=1.0": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 32.0,
+     "p90_delay": 64.0
+    },
+    "concept m=1.0, 10% labels": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 445.5,
+     "p90_delay": 780.1000000000001
+    }
+   }
+  },
+  "adwin_error|0.01": {
+   "family": "adwin_error",
+   "param": 0.01,
+   "alarms_per_10k": 0.0,
+   "runs_with_alarm": 0,
+   "runs": 20,
+   "scenarios": {
+    "concept m=0.5": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 160.0,
+     "p90_delay": 230.4000000000001
+    },
+    "concept m=1.0": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 64.0,
+     "p90_delay": 96.0
+    },
+    "concept m=1.0, 10% labels": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 725.5,
+     "p90_delay": 1144.7000000000005
+    }
+   }
+  },
+  "adwin_error|0.002": {
+   "family": "adwin_error",
+   "param": 0.002,
+   "alarms_per_10k": 0.0,
+   "runs_with_alarm": 0,
+   "runs": 20,
+   "scenarios": {
+    "concept m=0.5": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 224.0,
+     "p90_delay": 323.20000000000005
+    },
+    "concept m=1.0": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 64.0,
+     "p90_delay": 99.20000000000005
+    },
+    "concept m=1.0, 10% labels": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 981.5,
+     "p90_delay": 1206.8000000000002
+    }
+   }
+  },
+  "adwin_error|0.0001": {
+   "family": "adwin_error",
+   "param": 0.0001,
+   "alarms_per_10k": 0.0,
+   "runs_with_alarm": 0,
+   "runs": 20,
+   "scenarios": {
+    "concept m=0.5": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 288.0,
+     "p90_delay": 425.60000000000014
+    },
+    "concept m=1.0": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 96.0,
+     "p90_delay": 102.40000000000009
+    },
+    "concept m=1.0, 10% labels": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 1301.0,
+     "p90_delay": 2139.3
+    }
+   }
+  },
+  "adwin_confidence|0.1": {
+   "family": "adwin_confidence",
+   "param": 0.1,
+   "alarms_per_10k": 0.0,
+   "runs_with_alarm": 0,
+   "runs": 20,
+   "scenarios": {
+    "covariate sigma=2.0": {
+     "detected": 11,
+     "runs": 20,
+     "median_delay": 288.0,
+     "p90_delay": 1408.0
+    },
+    "prior pi=0.8": {
+     "detected": 0,
+     "runs": 20,
+     "median_delay": null,
+     "p90_delay": null
+    }
+   }
+  },
+  "adwin_confidence|0.01": {
+   "family": "adwin_confidence",
+   "param": 0.01,
+   "alarms_per_10k": 0.0,
+   "runs_with_alarm": 0,
+   "runs": 20,
+   "scenarios": {
+    "covariate sigma=2.0": {
+     "detected": 11,
+     "runs": 20,
+     "median_delay": 384.0,
+     "p90_delay": 2016.0
+    },
+    "prior pi=0.8": {
+     "detected": 0,
+     "runs": 20,
+     "median_delay": null,
+     "p90_delay": null
+    }
+   }
+  },
+  "adwin_confidence|0.002": {
+   "family": "adwin_confidence",
+   "param": 0.002,
+   "alarms_per_10k": 0.0,
+   "runs_with_alarm": 0,
+   "runs": 20,
+   "scenarios": {
+    "covariate sigma=2.0": {
+     "detected": 9,
+     "runs": 20,
+     "median_delay": 448.0,
+     "p90_delay": 1478.4
+    },
+    "prior pi=0.8": {
+     "detected": 0,
+     "runs": 20,
+     "median_delay": null,
+     "p90_delay": null
+    }
+   }
+  },
+  "adwin_confidence|0.0001": {
+   "family": "adwin_confidence",
+   "param": 0.0001,
+   "alarms_per_10k": 0.0,
+   "runs_with_alarm": 0,
+   "runs": 20,
+   "scenarios": {
+    "covariate sigma=2.0": {
+     "detected": 8,
+     "runs": 20,
+     "median_delay": 560.0,
+     "p90_delay": 1340.7999999999997
+    },
+    "prior pi=0.8": {
+     "detected": 0,
+     "runs": 20,
+     "median_delay": null,
+     "p90_delay": null
+    }
+   }
+  },
+  "ph_error|10.0": {
+   "family": "ph_error",
+   "param": 10.0,
+   "alarms_per_10k": 50.09375,
+   "runs_with_alarm": 20,
+   "runs": 20,
+   "scenarios": {
+    "concept m=0.5": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 27.0,
+     "p90_delay": 109.10000000000011
+    },
+    "concept m=1.0": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 11.5,
+     "p90_delay": 52.30000000000006
+    },
+    "concept m=1.0, 10% labels": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 126.0,
+     "p90_delay": 687.2000000000007
+    }
+   }
+  },
+  "ph_error|20.0": {
+   "family": "ph_error",
+   "param": 20.0,
+   "alarms_per_10k": 10.09375,
+   "runs_with_alarm": 20,
+   "runs": 20,
+   "scenarios": {
+    "concept m=0.5": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 31.5,
+     "p90_delay": 94.50000000000028
+    },
+    "concept m=1.0": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 18.5,
+     "p90_delay": 29.500000000000007
+    },
+    "concept m=1.0, 10% labels": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 144.5,
+     "p90_delay": 266.1
+    }
+   }
+  },
+  "ph_error|40.0": {
+   "family": "ph_error",
+   "param": 40.0,
+   "alarms_per_10k": 0.96875,
+   "runs_with_alarm": 19,
+   "runs": 20,
+   "scenarios": {
+    "concept m=0.5": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 81.0,
+     "p90_delay": 123.80000000000001
+    },
+    "concept m=1.0": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 42.5,
+     "p90_delay": 55.300000000000004
+    },
+    "concept m=1.0, 10% labels": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 419.5,
+     "p90_delay": 715.8000000000001
+    }
+   }
+  },
+  "ph_error|60.0": {
+   "family": "ph_error",
+   "param": 60.0,
+   "alarms_per_10k": 0.1875,
+   "runs_with_alarm": 6,
+   "runs": 20,
+   "scenarios": {
+    "concept m=0.5": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 159.5,
+     "p90_delay": 223.60000000000002
+    },
+    "concept m=1.0": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 65.5,
+     "p90_delay": 81.30000000000001
+    },
+    "concept m=1.0, 10% labels": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 762.0,
+     "p90_delay": 1065.9
+    }
+   }
+  },
+  "ph_error|100.0": {
+   "family": "ph_error",
+   "param": 100.0,
+   "alarms_per_10k": 0.0,
+   "runs_with_alarm": 0,
+   "runs": 20,
+   "scenarios": {
+    "concept m=0.5": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 279.0,
+     "p90_delay": 374.00000000000006
+    },
+    "concept m=1.0": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 117.0,
+     "p90_delay": 139.60000000000002
+    },
+    "concept m=1.0, 10% labels": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 1495.5,
+     "p90_delay": 1920.7000000000003
+    }
+   }
+  },
+  "ph_confidence|10.0": {
+   "family": "ph_confidence",
+   "param": 10.0,
+   "alarms_per_10k": 49.28125,
+   "runs_with_alarm": 20,
+   "runs": 20,
+   "scenarios": {
+    "covariate sigma=2.0": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 257.0,
+     "p90_delay": 740.2000000000002
+    },
+    "prior pi=0.8": {
+     "detected": 20,
+     "runs": 20,
+     "median_delay": 67.5,
+     "p90_delay": 257.8000000000001
+    }
+   }
+  },
+  "ph_confidence|20.0": {
+   "family": "ph_confidence",
+   "param": 20.0,
+   "alarms_per_10k": 9.71875,
+   "runs_with_alarm": 20,
+   "runs": 20,
+   "scenarios": {
+    "covariate sigma=2.0": {
+     "detected": 13,
+     "runs": 20,
+     "median_delay": 870.0,
+     "p90_delay": 2242.6000000000004
+    },
+    "prior pi=0.8": {
+     "detected": 19,
+     "runs": 20,
+     "median_delay": 525.0,
+     "p90_delay": 1649.3999999999996
+    }
+   }
+  },
+  "ph_confidence|40.0": {
+   "family": "ph_confidence",
+   "param": 40.0,
+   "alarms_per_10k": 1.09375,
+   "runs_with_alarm": 15,
+   "runs": 20,
+   "scenarios": {
+    "covariate sigma=2.0": {
+     "detected": 1,
+     "runs": 20,
+     "median_delay": 2197.0,
+     "p90_delay": 2197.0
+    },
+    "prior pi=0.8": {
+     "detected": 9,
+     "runs": 20,
+     "median_delay": 1465.0,
+     "p90_delay": 2128.2000000000003
+    }
+   }
+  },
+  "ph_confidence|60.0": {
+   "family": "ph_confidence",
+   "param": 60.0,
+   "alarms_per_10k": 0.03125,
+   "runs_with_alarm": 1,
+   "runs": 20,
+   "scenarios": {
+    "covariate sigma=2.0": {
+     "detected": 0,
+     "runs": 20,
+     "median_delay": null,
+     "p90_delay": null
+    },
+    "prior pi=0.8": {
+     "detected": 0,
+     "runs": 20,
+     "median_delay": null,
+     "p90_delay": null
+    }
+   }
+  },
+  "ph_confidence|100.0": {
+   "family": "ph_confidence",
+   "param": 100.0,
+   "alarms_per_10k": 0.0,
+   "runs_with_alarm": 0,
+   "runs": 20,
+   "scenarios": {
+    "covariate sigma=2.0": {
+     "detected": 0,
+     "runs": 20,
+     "median_delay": null,
+     "p90_delay": null
+    },
+    "prior pi=0.8": {
+     "detected": 0,
+     "runs": 20,
+     "median_delay": null,
+     "p90_delay": null
+    }
+   }
+  }
+ }
+}
